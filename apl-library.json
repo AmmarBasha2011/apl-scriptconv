@@ -1,0 +1,20 @@
+{
+  "name": "scriptconv",
+  "package": "scriptconv",
+  "version": "1.0.0",
+  "title": "مكتبة scriptconv — مكتبة scriptconv للغة APL للغة APL",
+  "description": "مكتبة scriptconv للغة APL. كلمات عربية للغة APL تلف حزمة scriptconv.",
+  "entry": "scriptconv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scriptconv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scriptconv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scriptconv"
+}
