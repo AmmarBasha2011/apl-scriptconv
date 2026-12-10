@@ -3,7 +3,7 @@
  "package": "scriptconv",
  "version": "1.0.0",
  "title": "مكتبة scriptconv للغة APL",
- "description": "مكتبة scriptconv للغة APL. كلمات عربية للغة APL تلف حزمة scriptconv.",
+ "description": "تحويل أنظمة الكتابة والرموز الصوتية بأسماء عربية: ISO 15924 وIPA.",
  "entry": "scriptconv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
